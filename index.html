@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Diseño de Interiores Online | Proyectos de Interiorismo 3D</title>
+    
+    <meta name="description" content="Transforma tu hogar con nuestro servicio de diseño de interiores online. Creamos proyectos de interiorismo 3D y decoración personalizados. ¡Solicita presupuesto!">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* VARIABLES DE DISEÑO: Beige, Negro y Blanco */
+        :root {
+            --beige: #f5f2ed;
+            --beige-dark: #e0ddd5;
+            --negro: #1a1a1a;
+            --blanco: #ffffff;
+            --texto: #333333;
+            --acento: #c5a47e; /* Dorado suave para botones */
+        }
+
+        /* RESET & ESTILOS BASE */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; line-height: 1.6; color: var(--texto); background-color: var(--blanco); }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--negro); }
+        a { text-decoration: none; transition: 0.3s; }
+        ul { list-style: none; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* HEADER & NAVEGACIÓN */
+        header { background: var(--blanco); padding: 20px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .logo { font-size: 1.5rem; font-weight: 600; letter-spacing: 2px; color: var(--negro); }
+        nav ul { display: flex; gap: 30px; }
+        nav a { color: var(--negro); font-size: 0.9rem; font-weight: 400; }
+        nav a:hover { color: var(--acento); }
+
+        /* HERO SECTION (UX: Impacto visual inmediato) */
+        .hero { height: 80vh; background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1600') no-repeat center center/cover; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: var(--blanco); padding: 20px; }
+        .hero h1 { color: var(--blanco); font-size: 3.5rem; margin-bottom: 20px; max-width: 800px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; font-weight: 300; }
+
+        /* BOTONES (Efecto Hover) */
+        .btn { background: var(--negro); color: var(--blanco); padding: 15px 40px; border: none; cursor: pointer; font-weight: 600; letter-spacing: 1px; display: inline-block; }
+        .btn:hover { background: var(--acento); transform: translateY(-3px); }
+
+        /* SECCIONES COMUNES */
+        section { padding: 80px 10%; }
+        .section-title { text-align: center; margin-bottom: 50px; }
+        .section-title h2 { font-size: 2.5rem; }
+        .section-title span { color: var(--acento); font-size: 0.9rem; text-transform: uppercase; letter-spacing: 3px; display: block; margin-bottom: 10px; }
+
+        /* SERVICIOS GRID */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .service-card { background: var(--beige); padding: 40px; text-align: center; transition: 0.4s; border: 1px solid transparent; }
+        .service-card:hover { border-color: var(--acento); background: var(--blanco); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+
+        /* FORMULARIO DE CONTACTO */
+        .contact-flex { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+        form { display: flex; flex-direction: column; gap: 15px; }
+        input, textarea { padding: 15px; border: 1px solid #ddd; font-family: inherit; }
+        
+        /* BANNER DE COOKIES (UX/Legal) */
+        #cookie-banner { position: fixed; bottom: 0; width: 100%; background: var(--negro); color: var(--blanco); padding: 15px; text-align: center; font-size: 0.8rem; z-index: 9999; }
+        #cookie-banner button { background: var(--acento); border: none; color: white; padding: 5px 15px; margin-left: 10px; cursor: pointer; }
+
+        /* FOOTER */
+        footer { background: var(--negro); color: var(--beige); padding: 60px 10% 20px; text-align: center; }
+        .social-link { color: var(--acento); font-size: 1.2rem; margin-bottom: 20px; display: block; }
+        .footer-legal a { color: #888; font-size: 0.8rem; margin: 0 10px; }
+
+        /* SEO SECTION (Backlinks Explanation) */
+        .seo-info { background: #f9f9f9; padding: 40px 10%; border-top: 1px solid #eee; font-size: 0.85rem; color: #777; }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .contact-flex { grid-template-columns: 1fr; }
+            header { flex-direction: column; gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">LINNET CONDE STUDIO</div>
+        <nav>
+            <ul>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="https://www.instagram.com/linnetcondestudio?igsh=ajJ6dDMwM211ZWo2" target="_blank" rel="noopener">Instagram</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Expertos en Diseño de Interiores Online</h1>
+            <p>Espacios elegantes y funcionales diseñados 100% en remoto.</p>
+            <a href="#contacto" class="btn">Solicitar proyecto</a>
+        </section>
+
+        <section id="servicios">
+            <div class="section-title">
+                <span>Lo que hacemos</span>
+                <h2>Servicios de Interiorismo Online</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=400" 
+                         alt="Proyectos de interiorismo online con visualización 3D fotorrealista" 
+                         title="Diseño 3D y Renderizado" 
+                         name="diseno-interiores-online-3d.jpg">
+                    <h3>Diseño 3D</h3>
+                    <p>Visualiza tu hogar antes de realizar cualquier cambio con renders de alta calidad.</p>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1616486341353-c92f34240a63?q=80&w=400" 
+                         alt="Decoración de interiores minimalista para salones modernos" 
+                         title="Asesoría en Decoración de Interiores" 
+                         name="decoracion-interiores-salon.jpg">
+                    <h3>Decoración de interiores</h3>
+                    <p>Selección de mobiliario, paleta de colores y textiles que reflejan tu esencia.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" style="background-color: var(--beige);">
+            <div class="section-title">
+                <span>Contacto</span>
+                <h2>Cuéntanos tu proyecto</h2>
+            </div>
+            <div class="contact-flex">
+                <div>
+                    <h3>¿Listo para transformar tu hogar?</h3>
+                    <p>Nuestro proceso de <strong>interiorismo online</strong> es sencillo, rápido y profesional. Recibe tu dossier completo sin salir de casa.</p>
+                </div>
+                <form action="#">
+                    <input type="text" placeholder="Nombre completo" required>
+                    <input type="email" placeholder="Email de contacto" required>
+                    <textarea rows="5" placeholder="Cuéntanos qué necesitas (ej: diseño de salón, dormitorio...)"></textarea>
+                    <button type="submit" class="btn">Enviar solicitud</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <aside class="seo-info">
+        <h3>Estrategia de Enlaces Entrantes (Backlinks):</h3>
+        <p>Para mejorar la autoridad de esta web, se buscarían backlinks desde:</p>
+        <ul>
+            <li><strong>Revistas Digitales:</strong> Enlaces desde 'AD Magazine' o 'El Mueble' con el anchor text <em>"diseño de interiores online"</em>.</li>
+            <li><strong>Blogs de Reformas:</strong> Artículos invitados en blogs de construcción sobre <em>"ventajas del interiorismo online"</em>.</li>
+            <li><strong>Pinterest:</strong> Enlaces directos desde tableros de inspiración hacia nuestros proyectos 3D.</li>
+        </ul>
+    </aside>
+
+    <footer>
+        <a href="https://www.instagram.com/linnetcondestudio?igsh=ajJ6dDMwM211ZWo2" class="social-link" target="_blank">Instagram: @linnetcondestudio</a>
+        <p>&copy; 2026 Linnet Conde Studio. Todos los derechos reservados.</p>
+        <div class="footer-legal">
+            <a href="aviso-legal.html">Aviso Legal</a>
+            <a href="privacidad.html">Política de Privacidad</a>
+            <a href="cookies.html">Política de Cookies</a>
+        </div>
+    </footer>
+
+    <div id="cookie-banner">
+        Utilizamos cookies para asegurar que damos la mejor experiencia al usuario en nuestra web. 
+        <a href="cookies.html" style="color:var(--acento)">Leer más</a>
+        <button onclick="document.getElementById('cookie-banner').style.display='none'">Aceptar</button>
+    </div>
+
+</body>
+</html>
